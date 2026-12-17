@@ -1,0 +1,6 @@
+{
+  "modo_duplicados": "avisar",
+  "prohibidos_heredados": [],
+  "exigir_etiquetas_docs": false,
+  "csv_parametros": "multiescala/parametros_simbolicos.csv"
+}
